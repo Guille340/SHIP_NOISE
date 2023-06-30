@@ -1,9 +1,11 @@
 % Input
-meterToFoot = 3.280839895;
 f = 10.^((-20:10)/10)*1000; % TOB from 10 Hz to 10 kHz
 l = 268 * meterToFoot; % vessel length [ft]
 V = 15; % vessel speed [kn]
 vesselClass = 'cruise'; % vessel class
+
+% Constants
+meterToFoot = 3.280839895;
 
 % Randi model
 [Ls_avg_rd, Ls_std_rd] = shipNoise_randi(f, l, V);
